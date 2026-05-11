@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ibtissam Salami — CV</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <!-- Font Awesome (icônes) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- CSS personnel -->
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- React + Babel CDN -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <div class="nav-logo">IS.</div>
+  <ul class="nav-links">
+    <li><a href="#header">Accueil</a></li>
+    <li><a href="#about">À Propos</a></li>
+    <li><a href="#skills">Compétences</a></li>
+    <li><a href="#formation">Formation</a></li>
+    <li><a href="#experiences">Expériences</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ===== HEADER / HERO ===== -->
+<section id="header">
+  <div class="hero-left">
+    <div class="profile-photo-wrapper">
+      <img src="ibtissam.png" alt="Ibtissam Salami" class="profile-photo"/>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="deco-corner"></div>
+    <p class="hero-tag">CV — 2026</p>
+    <h1 class="hero-name">Ibtissam<br><strong>Salami</strong></h1>
+    <p class="hero-title">Étudiante en Informatique · Faculté des Sciences Semlalia, Marrakech</p>
+    <p class="hero-bio">
+      Extrêmement motivée à développer constamment mes compétences et à évoluer 
+      professionnellement. Forte de mes expériences, je suis prête à relever de 
+      nouveaux défis avec détermination et enthousiasme. Mes parcours m'ont permis 
+      d'acquérir de l'autonomie, de la polyvalence et une excellente capacité d'adaptation.
+    </p>
+    <div class="hero-contacts">
+      <a href="tel:+212682121193"><i class="fas fa-phone"></i> +212 682-121193</a>
+      <a href="mailto:salamiibtisam7@gmail.com"><i class="fas fa-envelope"></i> salamiibtisam7@gmail.com</a>
+      <a href="https://linkedin.com/in/ibtissam-salami" target="_blank"><i class="fab fa-linkedin"></i> linkedin.com/in/ibtissam-salami</a>
+      <a href="https://github.com/IbtissamSalami" target="_blank"><i class="fab fa-github"></i> github.com/IbtissamSalami</a>
+      <a href="#"><i class="fas fa-map-marker-alt"></i> Ain Itti Zohour 01, Arset Abdeljalil, Marrakech</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== À PROPOS ===== -->
+<section id="about">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <span class="section-number">00</span>
+      <h2 class="section-title">À Propos</h2>
+    </div>
+    <div class="about-grid reveal">
+      <div class="about-text">
+        <p>Je m'appelle <strong>Ibtissam Salami</strong>, étudiante en deuxième année de Licence en Informatique à la Faculté des Sciences Semlalia de Marrakech. Mon parcours académique pluridisciplinaire — des sciences physiques à l'informatique — m'a forgé une rigueur analytique et une forte capacité d'adaptation.</p>
+        <br/>
+        <p>Passionnée par les nouvelles technologies et le développement web, je cherche à consolider mes compétences techniques tout en mettant à profit mon expérience professionnelle dans des environnements dynamiques. Mon passage dans des structures variées — librairie, centre de formation, grande surface — m'a appris à communiquer efficacement, à travailler en équipe et à m'adapter rapidement.</p>
+        <br/>
+        <p>Sérieuse, impliquée et toujours prête à relever de nouveaux défis, je suis déterminée à évoluer dans le domaine de l'informatique et à contribuer pleinement aux projets qui me seront confiés.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-item">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Expériences professionnelles</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">3+</span>
+          <span class="stat-label">Années de formation supérieure</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Langues maîtrisées</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMPÉTENCES ===== -->
+<section id="skills">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <span class="section-number">01</span>
+      <h2 class="section-title">Compétences</h2>
+    </div>
+    <div class="skills-grid">
+      <p class="skill-group-title reveal">Compétences techniques &amp; informatiques</p>
+      <div class="skill-item reveal">
+        <div class="skill-label"><span class="skill-name">Bureautique (Word, Excel, PowerPoint)</span><span class="skill-pct">85%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-label"><span class="skill-name">Programmation Web (HTML/CSS/JS)</span><span class="skill-pct">70%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-label"><span class="skill-name">Informatique générale</span><span class="skill-pct">75%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-label"><span class="skill-name">Gestion administrative</span><span class="skill-pct">80%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+      </div>
+      <p class="skill-group-title reveal" style="margin-top:20px;">Langues</p>
+      <div class="langues-grid reveal">
+        <div class="langue-item">
+          <span class="langue-name">Arabe</span>
+          <div class="langue-dots">
+            <div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div>
+          </div>
+        </div>
+        <div class="langue-item">
+          <span class="langue-name">Français</span>
+          <div class="langue-dots">
+            <div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="langue-item">
+          <span class="langue-name">Anglais</span>
+          <div class="langue-dots">
+            <div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+      <p class="skill-group-title reveal" style="margin-top:20px;">Qualités personnelles</p>
+      <div class="qualites-tags reveal">
+        <span class="qualite-tag">Créativité</span>
+        <span class="qualite-tag">Capacité d'adaptation</span>
+        <span class="qualite-tag">Esprit d'équipe</span>
+        <span class="qualite-tag">Orientation résultats</span>
+        <span class="qualite-tag">Excellentes compétences relationnelles</span>
+        <span class="qualite-tag">Respect des consignes</span>
+        <span class="qualite-tag">Communication</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FORMATION ===== -->
+<section id="formation">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <span class="section-number">02</span>
+      <h2 class="section-title">Formation</h2>
+    </div>
+    <div class="accordion reveal">
+      <div class="accordion-item">
+        <button class="accordion-btn">
+          <div class="acc-left"><span class="acc-year">2025 – En cours</span><span class="acc-title">Licence L2 Informatique</span></div>
+          <i class="fas fa-plus acc-icon"></i>
+        </button>
+        <div class="accordion-content"><p>Faculté des Sciences Semlalia, Marrakech. Changement de filière vers l'Informatique — modules : Programmation Web, Algorithmique, Base de données, Systèmes d'exploitation.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-btn">
+          <div class="acc-left"><span class="acc-year">09.2024 – 06.2025</span><span class="acc-title">Deuxième année — Physique</span></div>
+          <i class="fas fa-plus acc-icon"></i>
+        </button>
+        <div class="accordion-content"><p>Faculté des Sciences Semlalia, Marrakech. Deuxième année de licence en Physique, ayant renforcé mes capacités analytiques et de rigueur scientifique.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-btn">
+          <div class="acc-left"><span class="acc-year">31.07.2024</span><span class="acc-title">Formation en Bureautique — 45 heures</span></div>
+          <i class="fas fa-plus acc-icon"></i>
+        </button>
+        <div class="accordion-content"><p>Formation certifiante en outils bureautiques : Word, Excel, PowerPoint. Acquisition de compétences pratiques pour la gestion administrative et la productivité professionnelle.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-btn">
+          <div class="acc-left"><span class="acc-year">09.2023 – 05.2024</span><span class="acc-title">Tronc Commun MIP — Mathématiques, Informatique &amp; Physique</span></div>
+          <i class="fas fa-plus acc-icon"></i>
+        </button>
+        <div class="accordion-content"><p>Faculté des Sciences Semlalia, Marrakech. Nouvelles Filières Licences — Tronc Commun pluridisciplinaire alliant Mathématiques, Informatique et Physique.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-btn">
+          <div class="acc-left"><span class="acc-year">09.2022 – 06.2023</span><span class="acc-title">Baccalauréat — Sciences Physiques</span></div>
+          <i class="fas fa-plus acc-icon"></i>
+        </button>
+        <div class="accordion-content"><p>Lycée Qualifiant Abi Elabbas Essabti, Marrakech. Obtention du Baccalauréat en Sciences Physiques.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPÉRIENCES & PROJETS (composant React ProjectCard) ===== -->
+<section id="experiences">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <span class="section-number">03</span>
+      <h2 class="section-title">Expériences &amp; Projets</h2>
+    </div>
+    <div id="react-experiences"></div>
+  </div>
+</section>
+
+<!-- ===== CONTACT (composant React ContactForm) ===== -->
+<section id="contact">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <span class="section-number">04</span>
+      <h2 class="section-title">Contact</h2>
+    </div>
+    <div id="react-contact"></div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>© 2026 — Ibtissam Salami · Marrakech, Maroc</p>
+</footer>
+
+<!-- jQuery : interactions DOM -->
+<script src="script.js"></script>
+<!-- React : composants dynamiques -->
+<script type="text/babel" src="components.js"></script>
+
+</body>
+</html>
